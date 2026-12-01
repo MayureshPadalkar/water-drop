@@ -3,11 +3,8 @@ Water Drop QGIS Plugin
 
 Installation
 ------------
-1. Extract the water_drop_plugin folder.
-2. Copy the folder into your QGIS profile's python/plugins directory.
-3. Restart QGIS (or use Plugin Reloader if already installed).
-4. Open Plugins > Manage and Install Plugins.
-5. Enable "Water Drop".
+1. In QGIS v3.22 to v3.99, Open Plugins > Manage and Install Plugins.
+2. Install "Water Drop" plugin.
 
 Usage
 -----
